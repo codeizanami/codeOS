@@ -65,7 +65,7 @@ Actualmente el proyecto se construye sobre dos bases independientes: **Windows 1
 
 | Versión | Enfoque | Estado |
 |:---|:---|:---:|
-| **codeOS Gaming W11** | Máximo rendimiento para juegos, sobre Windows 11 | 🔜 Próximamente |
+| **codeOS Gaming W11** | Máximo rendimiento para juegos, sobre Windows 11 | ✅ Disponible |
 | **codeOS Estudio W11** | Limpio y estable para trabajar y estudiar, sobre Windows 11 | 🔜 Próximamente |
 | **codeOS Max W11** | Máximo rendimiento, sobre Windows 11 | 🔜 Próximamente |
 
@@ -86,10 +86,9 @@ Independientemente de la versión, lo siguiente no existe en ninguna ISO de code
 ### Adicional en las versiones Windows 11
 
 - Copilot
-- Widgets
+- Widgets *(desactivados)*
 - Chat de Teams en la barra de tareas
 - Recomendaciones del menú Inicio
-- Sugerencias de Snap
 - VBS (Virtualization-Based Security) desactivado
 - Menú contextual clásico de Windows 10 restaurado
 
@@ -116,20 +115,21 @@ Independientemente de la versión, lo siguiente no existe en ninguna ISO de code
 
 ---
 
-## codeOS Gaming W11 *(próximamente)*
+## codeOS Gaming W11
 
 > La misma filosofía de codeOS Gaming, adaptada a Windows 11 Pro.
 
-**Incluirá:**
+**Optimizaciones incluidas en la imagen:**
 
-- Todas las optimizaciones de codeOS Gaming (TCP/IP, GPU priority, Core Parking, Nagle, DNS, SysMain/Search desactivados)
+- Plan de energía alto rendimiento
+- GPU priority = 8, TCP/IP tuneado, Nagle desactivado, DNS Cloudflare y SysMain/Search desactivados, como en codeOS Gaming
+- Core Parking sin modificar — Windows 11 lo usa para repartir la carga entre los núcleos P y E de las CPU híbridas
+- Compatible con HAGS — su estado depende de Windows y del driver de la gráfica
 - VBS (Virtualization-Based Security) desactivado para reducir el impacto en rendimiento
-- Copilot, Widgets y Chat de Teams eliminados
+- Copilot y Chat de Teams eliminados, Widgets desactivados
 - Menú contextual clásico de Windows 10 restaurado
-- Recomendaciones del menú Inicio y sugerencias de Snap desactivadas
-- HPET configurado
-- Plan Ultimate Performance activado tras la instalación
-- Sin Xbox Game Bar — conserva Xbox runtime para compatibilidad con Steam y Game Pass
+- Recomendaciones del menú Inicio desactivadas
+- Xbox Game Bar incluida, con la grabación en segundo plano desactivada — conserva Xbox runtime para compatibilidad con Steam y Game Pass
 - Windows Defender activo
 
 ---
