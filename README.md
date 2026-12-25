@@ -1,11 +1,22 @@
 <div align="center">
 
-# codeOS
+```
+  ██████╗ ██████╗ ██████╗ ███████╗ ██████╗ ███████╗
+ ██╔════╝██╔═══██╗██╔══██╗██╔════╝██╔═══██╗██╔════╝
+ ██║     ██║   ██║██║  ██║█████╗  ██║   ██║███████╗
+ ██║     ██║   ██║██║  ██║██╔══╝  ██║   ██║╚════██║
+ ╚██████╗╚██████╔╝██████╔╝███████╗╚██████╔╝███████║
+  ╚═════╝ ╚═════╝ ╚═════╝ ╚══════╝ ╚═════╝ ╚══════╝
+```
 
 **Windows 10 y Windows 11 Pro, limpios y optimizados.**
 
 [![Versión](https://img.shields.io/github/v/release/codeizanami/codeOS?style=flat-square&label=versión&color=6366f1&labelColor=0d0d0f)](https://github.com/codeizanami/codeOS/releases)
-[![Uso](https://img.shields.io/badge/uso-personal_·_educativo-6366f1?style=flat-square&labelColor=0d0d0f)](LICENSE)
+[![Base](https://img.shields.io/badge/base-Windows_10_Pro-6366f1?style=flat-square&labelColor=0d0d0f)](https://codeOS.codeizanami.es)
+[![Base](https://img.shields.io/badge/base-Windows_11_Pro-6366f1?style=flat-square&labelColor=0d0d0f)](https://codeOS.codeizanami.es)
+[![Tool](https://img.shields.io/badge/herramienta-NTLite-6366f1?style=flat-square&labelColor=0d0d0f)](https://www.ntlite.com)
+[![License](https://img.shields.io/badge/uso-personal_·_educativo-6366f1?style=flat-square&labelColor=0d0d0f)](LICENSE)
+[![Made in Spain](https://img.shields.io/badge/hecho_en-España_🇪🇸-6366f1?style=flat-square&labelColor=0d0d0f)](https://codeizanami.es)
 
 **[🌐 Web](https://codeos.codeizanami.es)** · **[⬇ Descargar](https://codeos.codeizanami.es/#isos)** · **[🔧 codeUtils](https://github.com/codeizanami/codeUtils)**
 
@@ -13,7 +24,11 @@
 
 ---
 
-codeOS es un proyecto personal: la ISO oficial de Microsoft, modificada con [NTLite](https://www.ntlite.com) para quitar lo que sobra y ajustar el resto. Instalas y ya está listo.
+## ¿Qué es codeOS?
+
+codeOS es un proyecto personal que parte de la ISO oficial de Windows Pro y la modifica con [NTLite](https://www.ntlite.com): quita el bloatware y la telemetría, y deja el sistema ajustado para un uso concreto.
+
+La idea es no tener que configurar Windows cada vez que lo instalas. Eliges la versión que encaja contigo, la instalas y ya está lista.
 
 ## Versiones
 
