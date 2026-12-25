@@ -25,7 +25,7 @@
 
 ## ¿Qué es codeOS?
 
-codeOS es un proyecto personal que parte de la ISO oficial de Windows Pro y la modifica con [NTLite](https://www.ntlite.com): quita el bloatware y la telemetría, y deja el sistema ajustado para un uso concreto.
+codeOS es un proyecto personal que parte de la ISO oficial de Windows Pro y la modifica: quita el bloatware y la telemetría, y deja el sistema ajustado para un uso concreto.
 
 La idea es no tener que configurar Windows cada vez que lo instalas. Eliges la versión que encaja contigo, la instalas y ya está lista.
 
