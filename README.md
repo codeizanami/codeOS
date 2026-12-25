@@ -1,22 +1,11 @@
 <div align="center">
 
-```
-  ██████╗ ██████╗ ██████╗ ███████╗ ██████╗ ███████╗
- ██╔════╝██╔═══██╗██╔══██╗██╔════╝██╔═══██╗██╔════╝
- ██║     ██║   ██║██║  ██║█████╗  ██║   ██║███████╗
- ██║     ██║   ██║██║  ██║██╔══╝  ██║   ██║╚════██║
- ╚██████╗╚██████╔╝██████╔╝███████╗╚██████╔╝███████║
-  ╚═════╝ ╚═════╝ ╚═════╝ ╚══════╝ ╚═════╝ ╚══════╝
-```
+# codeOS
 
 **Windows 10 y Windows 11 Pro, limpios y optimizados.**
 
 [![Versión](https://img.shields.io/github/v/release/codeizanami/codeOS?style=flat-square&label=versión&color=6366f1&labelColor=0d0d0f)](https://github.com/codeizanami/codeOS/releases)
-[![Base](https://img.shields.io/badge/base-Windows_10_Pro-6366f1?style=flat-square&labelColor=0d0d0f)](https://codeOS.codeizanami.es)
-[![Base](https://img.shields.io/badge/base-Windows_11_Pro-6366f1?style=flat-square&labelColor=0d0d0f)](https://codeOS.codeizanami.es)
-[![Tool](https://img.shields.io/badge/herramienta-NTLite-6366f1?style=flat-square&labelColor=0d0d0f)](https://www.ntlite.com)
-[![License](https://img.shields.io/badge/uso-personal_·_educativo-6366f1?style=flat-square&labelColor=0d0d0f)](LICENSE)
-[![Made in Spain](https://img.shields.io/badge/hecho_en-España_🇪🇸-6366f1?style=flat-square&labelColor=0d0d0f)](https://codeizanami.es)
+[![Uso](https://img.shields.io/badge/uso-personal_·_educativo-6366f1?style=flat-square&labelColor=0d0d0f)](LICENSE)
 
 **[🌐 Web](https://codeos.codeizanami.es)** · **[⬇ Descargar](https://codeos.codeizanami.es/#isos)** · **[🔧 codeUtils](https://github.com/codeizanami/codeUtils)**
 
@@ -54,21 +43,9 @@ codeOS es un proyecto personal: la ISO oficial de Microsoft, modificada con [NTL
 
 Para instalar apps o aplicar más ajustes, usa [codeUtils](https://github.com/codeizanami/codeUtils).
 
-## Herramientas utilizadas
+## Aviso
 
-| Herramienta | Uso |
-|:---|:---|
-| [NTLite](https://www.ntlite.com) | Modificación de imágenes Windows — eliminación de componentes y tweaks en la ISO |
-| [Windows ADK](https://learn.microsoft.com/es-es/windows-hardware/get-started/adk-install) | `oscdimg` para generar ISOs booteables |
-| [Rufus](https://rufus.ie) | Grabación del USB de arranque |
-
-## Notas legales
-
-- Las ISOs de codeOS parten de imágenes oficiales de Microsoft.
-- codeOS es un proyecto de uso **personal y educativo**.
-- No se distribuye ninguna clave de activación de Windows.
-- Microsoft Windows requiere licencia válida para su uso.
-- No se permite la redistribución comercial.
+Proyecto de uso personal y educativo, sin redistribución comercial. No incluye claves: necesitas una licencia válida de Windows.
 
 ---
 
